@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Code 自動化・効率化事例集</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">⚡ Claude Code Cases</div>
+      <p class="tagline">自動化・効率化の実践事例まとめ</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Claude Code で実現する<br>開発の自動化・効率化</h1>
+      <p>Claude Code を活用したコード生成・レビュー・テスト・デプロイなど、<br>現場で使われる実践的なユースケースを紹介します。</p>
+      <div class="hero-stats">
+        <div class="stat"><span class="num">8</span><span class="label">事例カテゴリ</span></div>
+        <div class="stat"><span class="num">70%+</span><span class="label">作業時間削減</span></div>
+        <div class="stat"><span class="num">∞</span><span class="label">応用の可能性</span></div>
+      </div>
+    </section>
+
+    <section class="cases">
+      <h2>自動化・効率化事例</h2>
+      <div class="grid">
+
+        <div class="card" data-category="code">
+          <div class="card-icon">🤖</div>
+          <div class="card-tag">コード生成</div>
+          <h3>ボイラープレートの自動生成</h3>
+          <p>API エンドポイント・DB マイグレーション・テストファイルなど、繰り返しパターンのコードを自然言語の指示から即座に生成。CRUD ひな型を30秒で展開。</p>
+          <div class="card-meta">
+            <span class="badge green">工数削減 80%</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="review">
+          <div class="card-icon">🔍</div>
+          <div class="card-tag">コードレビュー</div>
+          <h3>PR 自動レビュー & コメント</h3>
+          <p>git diff を Claude に渡すと、バグ候補・セキュリティ脆弱性・スタイル違反を検出し GitHub コメントとして自動投稿。レビュワーの負担を大幅軽減。</p>
+          <div class="card-meta">
+            <span class="badge blue">レビュー時間 60%削減</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="test">
+          <div class="card-icon">✅</div>
+          <div class="card-tag">テスト</div>
+          <h3>ユニットテストの自動生成</h3>
+          <p>既存の関数・クラスを読み込ませてテストケースを自動生成。エッジケースの網羅・モックの自動記述まで対応し、カバレッジを効率的に向上。</p>
+          <div class="card-meta">
+            <span class="badge green">カバレッジ +40%</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="refactor">
+          <div class="card-icon">♻️</div>
+          <div class="card-tag">リファクタリング</div>
+          <h3>レガシーコードの現代化</h3>
+          <p>古い JavaScript を TypeScript に移行、Class Components を Hooks に書き換えなど、大規模なリファクタリングを安全かつ高速に実施。影響範囲も自動チェック。</p>
+          <div class="card-meta">
+            <span class="badge orange">移行期間 1/3 に短縮</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="docs">
+          <div class="card-icon">📝</div>
+          <div class="card-tag">ドキュメント</div>
+          <h3>API ドキュメントの自動生成</h3>
+          <p>ソースコードから JSDoc / OpenAPI スペックを自動生成。README や CHANGELOG の更新も git log を元に自動化し、ドキュメント陳腐化を防止。</p>
+          <div class="card-meta">
+            <span class="badge blue">ドキュメント作業 90%削減</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="ci">
+          <div class="card-icon">🚀</div>
+          <div class="card-tag">CI/CD</div>
+          <h3>GitHub Actions ワークフロー生成</h3>
+          <p>「Node.js プロジェクトの CI を作って」と一言で、lint・test・build・deploy のパイプラインを自動構築。環境変数設定のアドバイスまで提供。</p>
+          <div class="card-meta">
+            <span class="badge green">設定時間 75%削減</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="debug">
+          <div class="card-icon">🐛</div>
+          <div class="card-tag">デバッグ</div>
+          <h3>エラーログの自動解析と修正提案</h3>
+          <p>スタックトレースを貼り付けるだけで根本原因を特定し、修正コードを提示。複雑な非同期バグや型エラーも会話形式で素早く解消。</p>
+          <div class="card-meta">
+            <span class="badge orange">デバッグ時間 50%削減</span>
+          </div>
+        </div>
+
+        <div class="card" data-category="migration">
+          <div class="card-icon">🔄</div>
+          <div class="card-tag">データ移行</div>
+          <h3>DB スキーマ変更とデータ変換</h3>
+          <p>旧スキーマと新スキーマを渡すとマイグレーションスクリプトを自動生成。データ変換ロジック・ロールバック処理・実行確認まで一貫してサポート。</p>
+          <div class="card-meta">
+            <span class="badge blue">移行スクリプト作成 70%削減</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="workflow">
+      <h2>典型的な活用フロー</h2>
+      <div class="flow">
+        <div class="flow-step">
+          <div class="flow-num">1</div>
+          <div class="flow-text">
+            <strong>要件を自然言語で伝える</strong>
+            <p>「○○を実装して」「このバグを直して」と指示</p>
+          </div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-num">2</div>
+          <div class="flow-text">
+            <strong>Claude がコードを生成・編集</strong>
+            <p>ファイルを直接読み書きして実装</p>
+          </div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-num">3</div>
+          <div class="flow-text">
+            <strong>テスト・レビューも自動化</strong>
+            <p>テスト実行・PR コメントまで連続実行</p>
+          </div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-num">4</div>
+          <div class="flow-text">
+            <strong>人間は判断・確認に集中</strong>
+            <p>承認するだけでマージ・デプロイ完了</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tips">
+      <h2>効果を高めるポイント</h2>
+      <div class="tips-grid">
+        <div class="tip">
+          <span class="tip-icon">📌</span>
+          <strong>CLAUDE.md でコンテキストを共有</strong>
+          <p>プロジェクトのルール・ディレクトリ構造・使用技術を記載しておくと指示精度が大幅アップ。</p>
+        </div>
+        <div class="tip">
+          <span class="tip-icon">🔗</span>
+          <strong>MCP サーバーで外部連携</strong>
+          <p>GitHub・Slack・DB などを MCP で繋ぐと、Claude が直接操作して更に自動化が進む。</p>
+        </div>
+        <div class="tip">
+          <span class="tip-icon">🪝</span>
+          <strong>Hooks で前後処理を自動化</strong>
+          <p>ツール実行前後にフックを設定することで、lint・フォーマット・通知を自動実行。</p>
+        </div>
+        <div class="tip">
+          <span class="tip-icon">🤝</span>
+          <strong>マルチエージェントで並列処理</strong>
+          <p>複数の Claude エージェントが並列でタスクをこなす構成で、大規模な自動化を実現。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with Claude Code · <a href="https://claude.ai/code" target="_blank">claude.ai/code</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
